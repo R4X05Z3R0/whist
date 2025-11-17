@@ -1,4 +1,4 @@
-public class Card implements Comparable<Card>{
+public class Card {
     private Suit suit;
     private Rank rank;
 
@@ -21,13 +21,13 @@ public class Card implements Comparable<Card>{
         return getRank() + " of " + getSuit();
     }
 
-    @Override
-    public int compareTo(Card other) {
-        int suitComparision = this.suit.compareTo(other.getSuit());
-
-        if (suitComparision!= 0 ){
-            return suitComparision;
-        }
-        return this.rank.compareTo(other.getRank());
-    }
+//    @Override
+//    public int compareTo(Card other) {
+//        int suitComparision = this.suit.compareTo(other.getSuit());
+//
+//        if (suitComparision!= 0 ){
+//            return suitComparision;
+//        }
+//        return this.rank.compareTo(other.getRank());
+//    }
 }
